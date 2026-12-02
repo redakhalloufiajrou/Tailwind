@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nómada</title>
+    <link rel="stylesheet" href="../src/output.css">
+</head>
+
+<body>
+    <header class="flex items-center justify-between p-5 m-5 bg-white">
+        <div>
+            <a href="#" class="flex items-center text-black text-2xl font-bold">Nómada.</a>
+        </div>
+        <div class="flex items-center space-x-8">
+            <nav class="flex items-center space-x-8">
+                <a href="#"
+                    class="text-sm font-medium text-gray-500 hover:text-black focus:outline-none focus:underline transition">Destinos</a>
+                <a href="#"
+                    class="text-sm font-medium text-gray-500 hover:text-black focus:outline-none focus:underline transition">Ventajas</a>
+                <a href="#"
+                    class="text-sm font-medium text-gray-500 hover:text-black focus:outline-none focus:underline transition">Contacto</a>
+            </nav>
+        </div>
+        <div>
+            <button class="border-[1px] border-gray-200 rounded-full p-2">
+                <img src="img/icono-luna.png" alt="" class="h-8 w-8 cursor-pointer">
+                <img src="img/icono-sol.png" alt="" class="h-8 w-8 hidden">
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="flex items-center justify-around pt-20 m-2">
+            <div class="absolute -top-32 -left-32 size-96 rounded-full bg-violet-400/30 blur-3xl dark:bg-violet-600/20">
+            </div>
+            <div class="absolute top-20 -right-32 size-96 rounded-full bg-pink-400/30 blur-3xl dark:bg-pink-600/20">
+            </div>
+            <div>
+                <div class="pb-6 flex justify-start">
+                    <p
+                        class="flex items-center py-1.5 px-4 text-sm text-purple-600 font-bold bg-purple-100 rounded-full">
+                        🛩️ Más de 120 destinos
+                    </p>
+                </div>
+                <h1 class="text-black text-7xl max-w-2xl font-bold pb-6">Viajes que se <br><span
+                        class="bg-gradient-to-r from-purple-600 via-fuchsia-500 to-pink-500 bg-clip-text text-transparent">recuerdan</span>
+                </h1>
+                <p class="max-w-md text-gray-700 pb-8">Diserñamos tu próxima aventura a medida: tú eliges el destino,
+                    nosotros nos ocupamos del resto.</p>
+                <div class="flex items-center space-x-6 pb-5">
+                    <a href="#"
+                        class="bg-purple-600 hover:bg-purple-700 text-white text-sm font-medium px-6 py-3 rounded-lg shadow-lg shadow-purple-500/50 transition-all">
+                        Ver destinos
+                    </a>
+                    <a href="#"
+                        class="bg-white hover:bg-gray-50 border border-gray-300 text-black text-sm font-medium px-6 py-3 rounded-lg shadow-sm transition-colors">
+                        Hablar con un experto
+                    </a>
+                </div>
+            </div>
+            <div>
+                <img src="img/aurora.jpg" alt="Vista previa de Aurora"
+                    class="h-[480px] w-auto rounded-2xl shadow-2xl shadow-purple-500/30">
+            </div>
+        </section>
+        <section class="py-24 min-h-screen flex flex-col justify-center">
+            <div class="flex flex-col items-center text-center mb-12">
+                <h2 class="text-4xl text-black font-bold pb-2">Destinos populares</h2>
+                <p class="text-base text-gray-600">Los favoritos de nuestros viajeros este año.</p>
+            </div>
+
+            <div class="flex flex-wrap justify-around gap-20 max-w-6xl mx-auto px-4">
+                <figure class="bg-white rounded-2xl shadow-md overflow-hidden flex flex-col w-72 min-h-[350px]">
+                    <img src="img/playa.jpg" alt="Bali, Indonesia" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-bold text-lg mb-1">Bali, Indonesia</h3>
+                        <p class="text-gray-600 text-sm mb-4">Playas, templos y arrozales</p>
+                        <div class="flex justify-between">
+                            <p class="text-purple-600 font-bold text-lg mt-auto">890 €</p>
+                            <p class="text-xs text-gray-600">7 noches</p>
+                        </div>
+                    </div>
+                </figure>
+
+                <figure class="bg-white rounded-2xl shadow-md overflow-hidden flex flex-col w-72 min-h-[350px]">
+                    <img src="img/montana.jpg" alt="Alpes, Suiza" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-bold text-lg mb-1">Alpes, Suiza</h3>
+                        <p class="text-gray-600 text-sm mb-4">Rutas de montaña y lagos de postal</p>
+                        <div class="flex justify-between">
+                            <p class="text-purple-600 font-bold text-lg mt-auto">1.150 €</p>
+                            <p class="text-xs text-gray-600">5 noches</p>
+                        </div>
+                    </div>
+                </figure>
+
+                <figure class="bg-white rounded-2xl shadow-md overflow-hidden flex flex-col w-72 min-h-[350px]">
+                    <img src="img/ciudad.jpg" alt="Tokio, Japón" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-bold text-lg mb-1">Tokio, Japón</h3>
+                        <p class="text-gray-600 text-sm mb-4">Neones, cultura y la mejor comida.</p>
+                        <div class="flex justify-between">
+                            <p class="text-purple-600 font-bold text-lg mt-auto">1.390 €</p>
+                            <p class="text-xs text-gray-600">8 noches</p>
+                        </div>
+                    </div>
+                </figure>
+            </div>
+        </section>
+        <section class="flex flex-wrap justify-around gap-2 max-w-6xl mx-auto px-4">
+            <figure class="w-72 flex flex-col min-h-[350px] text-center">
+                <p class="pb-3 text-3xl">🧭</p>
+                <h3 class="font-bold text-xl pb-2">Viajes a medida</h3>
+                <p>Cada ruta se adapta a tus gustos y a tu ritmo.</p>
+            </figure>
+            <figure class="w-72 flex flex-col min-h-[350px] text-center">
+                <p class="pb-3 text-3xl">🛟</p>
+                <h3 class="font-bold text-xl pb-2">Ayuda 24/7</h3>
+                <p>Te acompañamos antes, durante y después del viaje.</p>
+            </figure>
+            <figure class="w-72 flex flex-col min-h-[350px] text-center">
+                <p class="bgpb-3 text-3xl">💸</p>
+                <h3 class="font-bold text-xl pb-2">Mejor precio</h3>
+                <p>Si lo encuentras más barato, te devolvemos la diferencia.</p>
+            </figure>
+        </section>
+    </main>
+</body>
+
+</html>

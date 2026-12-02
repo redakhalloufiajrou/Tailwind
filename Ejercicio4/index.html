@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -33,9 +33,10 @@
         </div>
 
         <div>
-            <a href="#" class="flex items-center">
-                <img src="assets-png/icono-luna.png" alt="Modo oscuro" class="h-7 w-auto">
-            </a>
+            <button class="border-[1px] border-gray-200 rounded-full p-2">
+                <img src="assets-png/icono-luna.png" alt="" class="h-8 w-8 cursor-pointer">
+                <img src="assets-png/icono-sol.png" alt="" class="h-8 w-8 hidden">
+            </button>
         </div>
     </header>
     <main>
@@ -147,6 +148,18 @@
             </div>
         </section>
     </main>
+    <script>
+        const boton = document.querySelector("button")
+        const luna = document.querySelector("button img:first-child")
+        const sol = document.querySelector("button img:last-child")
+        boton.addEventListener("click",()=>{
+            document.documentElement.classList.toggle("dark")
+            sol.classList.toggle("hidden")
+            luna.classList.toggle("hidden")
+        });
+        
+
+    </script>
 </body>
 
 </html>
